@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Case study: Esha Patel's equity portfolio tracker, benchmark dashboard, and Ulta Beauty revenue forecast." />
+  <meta name="theme-color" content="#0d1f1b" />
+  <title>Equity Portfolio & ULTA Forecast | Esha Patel</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="Esha Patel home">EP</a>
+      <nav class="site-nav project-nav" aria-label="Project navigation">
+        <a href="index.html#work">← All work</a>
+        <a class="nav-cta" href="assets/Esha_Patel_Resume.pdf" target="_blank" rel="noopener">Resume</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="project-hero section">
+      <div class="container project-hero-grid">
+        <div class="reveal">
+          <p class="eyebrow">Flagship project · Excel</p>
+          <h1>Equity Portfolio &amp; ULTA Revenue Forecast</h1>
+          <p class="hero-text">
+            A self-directed finance project that combines portfolio tracking, performance benchmarking, dashboard reporting, and a driver-based public-company revenue forecast in one documented workbook.
+          </p>
+          <div class="tag-row">
+            <span>Portfolio Analysis</span><span>Excel</span><span>Forecasting</span><span>Benchmarking</span>
+          </div>
+          <div class="hero-actions">
+            <a class="button button-primary" href="assets/Esha_Patel_Portfolio_Project.xlsx" download>Download workbook</a>
+            <a class="button button-ghost" href="#methodology">View methodology</a>
+          </div>
+        </div>
+        <aside class="project-meta-card reveal">
+          <dl>
+            <div><dt>Project date</dt><dd>May 2026 snapshot</dd></div>
+            <div><dt>Portfolio inception</dt><dd>September 2025</dd></div>
+            <div><dt>Holdings modeled</dt><dd>10 securities</dd></div>
+            <div><dt>Forecast period</dt><dd>FY2025E–FY2027E</dd></div>
+            <div><dt>Primary tool</dt><dd>Microsoft Excel</dd></div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <section class="case-strip">
+      <div class="container case-strip-grid">
+        <div><span>01</span><strong>Portfolio tracker</strong><small>weights, returns, P&amp;L, contribution</small></div>
+        <div><span>02</span><strong>Dashboard</strong><small>KPIs, allocation, benchmark</small></div>
+        <div><span>03</span><strong>ULTA forecast</strong><small>historicals + editable assumptions</small></div>
+      </div>
+    </section>
+
+    <section class="section" id="methodology">
+      <div class="container case-grid">
+        <aside class="case-sidebar reveal">
+          <p class="eyebrow">01 · Objective</p>
+          <h2>Build one workbook that tells a finance story end to end.</h2>
+        </aside>
+        <div class="case-content reveal">
+          <p class="lead">
+            I built the workbook to practice the same workflow an analyst uses repeatedly: organize inputs, calculate performance, summarize the important KPIs, compare results against a benchmark, and document the assumptions behind a forward-looking forecast.
+          </p>
+          <div class="callout-grid">
+            <div><strong>Inputs</strong><span>shares, cost basis, market prices, revenue history, forecast growth</span></div>
+            <div><strong>Calculations</strong><span>market value, portfolio weight, P&amp;L, return, contribution, CAGR</span></div>
+            <div><strong>Outputs</strong><span>dashboard KPIs, sector allocation, benchmark comparison, FY2027E revenue</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tint">
+      <div class="container case-grid">
+        <aside class="case-sidebar reveal">
+          <p class="eyebrow">02 · Portfolio model</p>
+          <h2>10 securities across six sectors.</h2>
+        </aside>
+        <div class="case-content reveal">
+          <p>
+            The tracker records shares, cost per share, market price, cost value, market value, position weight, unrealized gain/loss, holding-period return, and contribution to total portfolio return for each security.
+          </p>
+
+          <div class="sector-card">
+            <div class="card-head">
+              <div>
+                <p class="mini-label">Illustrative workbook snapshot</p>
+                <h3>Sector allocation</h3>
+              </div>
+              <span class="disclosure-badge">Prices are placeholder inputs</span>
+            </div>
+            <div class="bar-list">
+              <div class="bar-row"><span>Information Technology</span><div class="bar-track"><i style="width:36.1%"></i></div><strong>36.1%</strong></div>
+              <div class="bar-row"><span>Consumer Discretionary</span><div class="bar-track"><i style="width:18.3%"></i></div><strong>18.3%</strong></div>
+              <div class="bar-row"><span>Consumer Staples</span><div class="bar-track"><i style="width:16.2%"></i></div><strong>16.2%</strong></div>
+              <div class="bar-row"><span>Financials</span><div class="bar-track"><i style="width:12.3%"></i></div><strong>12.3%</strong></div>
+              <div class="bar-row"><span>Energy</span><div class="bar-track"><i style="width:9.0%"></i></div><strong>9.0%</strong></div>
+              <div class="bar-row"><span>Health Care</span><div class="bar-track"><i style="width:8.2%"></i></div><strong>8.2%</strong></div>
+            </div>
+            <p class="figure-note">Allocation is calculated from the workbook’s May 2026 model snapshot. The workbook labels equity prices as placeholder values that should be refreshed before using performance outputs.</p>
+          </div>
+
+          <div class="holdings-table-wrap" role="region" aria-label="Portfolio holdings" tabindex="0">
+            <table class="holdings-table">
+              <thead><tr><th>Ticker</th><th>Company</th><th>Sector</th></tr></thead>
+              <tbody>
+                <tr><td>AAPL</td><td>Apple</td><td>Information Technology</td></tr>
+                <tr><td>MSFT</td><td>Microsoft</td><td>Information Technology</td></tr>
+                <tr><td>NVDA</td><td>NVIDIA</td><td>Information Technology</td></tr>
+                <tr><td>JPM</td><td>JPMorgan Chase</td><td>Financials</td></tr>
+                <tr><td>JNJ</td><td>Johnson &amp; Johnson</td><td>Health Care</td></tr>
+                <tr><td>AMZN</td><td>Amazon</td><td>Consumer Discretionary</td></tr>
+                <tr><td>ULTA</td><td>Ulta Beauty</td><td>Consumer Discretionary</td></tr>
+                <tr><td>XOM</td><td>Exxon Mobil</td><td>Energy</td></tr>
+                <tr><td>PG</td><td>Procter &amp; Gamble</td><td>Consumer Staples</td></tr>
+                <tr><td>COST</td><td>Costco</td><td>Consumer Staples</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container case-grid">
+        <aside class="case-sidebar reveal">
+          <p class="eyebrow">03 · Dashboard</p>
+          <h2>Turn calculations into decision-ready KPIs.</h2>
+        </aside>
+        <div class="case-content reveal">
+          <p>
+            The dashboard pulls directly from the portfolio sheet to summarize market value, cost basis, unrealized P&amp;L, holding count, portfolio return, and excess return versus the S&amp;P 500. This keeps the analytical logic separate from the presentation layer.
+          </p>
+          <div class="dashboard-mock" aria-label="Dashboard workflow illustration">
+            <div class="dash-kpi"><small>Market Value</small><strong>Formula-linked</strong></div>
+            <div class="dash-kpi"><small>Unrealized P&amp;L</small><strong>Formula-linked</strong></div>
+            <div class="dash-kpi"><small>Portfolio Return</small><strong>Formula-linked</strong></div>
+            <div class="dash-kpi"><small>Alpha vs S&amp;P</small><strong>Formula-linked</strong></div>
+          </div>
+          <p class="figure-note">Performance values are intentionally not promoted here as “live” because the source workbook explicitly identifies its market-price cells as placeholders.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tint">
+      <div class="container case-grid">
+        <aside class="case-sidebar reveal">
+          <p class="eyebrow">04 · ULTA forecast</p>
+          <h2>From reported history to an editable FY2027E view.</h2>
+        </aside>
+        <div class="case-content reveal">
+          <p>
+            The revenue model uses historical Ulta Beauty net sales from FY2020A–FY2024A, then applies editable top-down growth assumptions of 4.5% for FY2025E, 5.0% for FY2026E, and 4.0% for FY2027E.
+          </p>
+
+          <div class="forecast-card">
+            <div class="card-head">
+              <div>
+                <p class="mini-label">Net sales · $ billions</p>
+                <h3>ULTA revenue history &amp; forecast</h3>
+              </div>
+              <span class="forecast-highlight">FY2027E ≈ $12.89B</span>
+            </div>
+            <div class="forecast-bars" aria-label="Ulta revenue bar chart">
+              <div><i style="height:47.7%"></i><strong>$6.15</strong><span>FY20A</span></div>
+              <div><i style="height:67.0%"></i><strong>$8.63</strong><span>FY21A</span></div>
+              <div><i style="height:79.2%"></i><strong>$10.21</strong><span>FY22A</span></div>
+              <div><i style="height:87.0%"></i><strong>$11.21</strong><span>FY23A</span></div>
+              <div><i style="height:87.6%"></i><strong>$11.30</strong><span>FY24A</span></div>
+              <div class="estimate"><i style="height:91.6%"></i><strong>$11.80</strong><span>FY25E</span></div>
+              <div class="estimate"><i style="height:96.2%"></i><strong>$12.39</strong><span>FY26E</span></div>
+              <div class="estimate"><i style="height:100%"></i><strong>$12.89</strong><span>FY27E</span></div>
+            </div>
+          </div>
+
+          <div class="assumption-grid">
+            <div><span>FY2025E</span><strong>4.5%</strong><small>recovery assumption</small></div>
+            <div><span>FY2026E</span><strong>5.0%</strong><small>store growth + comps</small></div>
+            <div><span>FY2027E</span><strong>4.0%</strong><small>moderated growth</small></div>
+          </div>
+          <p class="figure-note">The workbook describes this as a top-down revenue forecast rather than a full three-statement model; no margin or cash-flow assumptions are included.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container case-grid">
+        <aside class="case-sidebar reveal">
+          <p class="eyebrow">05 · Model discipline</p>
+          <h2>Document assumptions and limitations instead of hiding them.</h2>
+        </aside>
+        <div class="case-content reveal">
+          <div class="lessons-grid">
+            <article>
+              <span>01</span>
+              <h3>Separate inputs from formulas</h3>
+              <p>The workbook uses a color convention to distinguish hardcoded inputs, calculations, linked cells, and fields requiring refresh.</p>
+            </article>
+            <article>
+              <span>02</span>
+              <h3>Benchmark with context</h3>
+              <p>Portfolio performance is compared with the S&amp;P 500 using a simple holding-period framework rather than overstating precision.</p>
+            </article>
+            <article>
+              <span>03</span>
+              <h3>State the model boundary</h3>
+              <p>Returns exclude dividends and fees, and the ULTA forecast is intentionally revenue-only rather than a full valuation model.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section">
+      <div class="container contact-card reveal">
+        <div>
+          <p class="eyebrow">Project files</p>
+          <h2>Review the underlying workbook.</h2>
+          <p>The Excel file includes the formulas, assumptions, portfolio tracker, dashboard, and ULTA forecast shown in this case study.</p>
+        </div>
+        <div class="contact-actions">
+          <a class="button button-light" href="assets/Esha_Patel_Portfolio_Project.xlsx" download>Download Excel</a>
+          <a class="button button-outline-light" href="index.html">Back home</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <span>© <span id="year"></span> Esha Patel</span>
+      <span>Finance &amp; Analytics Portfolio</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
